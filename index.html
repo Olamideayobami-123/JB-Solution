@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JB Solution | Uninterrupted Power. Engineered for You.</title>
+  <meta name="description" content="JB Solution provides certified residential and commercial solar power installations, hybrid inverters, LiFePO4 battery storage, and electrical engineering services." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#080D1A',
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#1E3A8A',
+            },
+            amber: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            },
+            emerald: {
+              500: '#10B981',
+              600: '#059669',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(15, 23, 42, 0.08)',
+            'amber-glow': '0 10px 25px -5px rgba(245, 158, 11, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #0F172A;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Subtle architectural engineering grid pattern */
+    .bg-engineering-grid {
+      background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at 85% 20%, rgba(30, 58, 138, 0.55) 0%, rgba(15, 23, 42, 1) 62%);
+    }
+    /* Smooth FAQ accordion transitions */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease-out;
+    }
+    .faq-item.active .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+    /* Pulse animation for live status & WhatsApp button */
+    @keyframes subtlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+    .animate-subtle-pulse {
+      animation: subtlePulse 3s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-navy-900">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY NAVIGATION BAR                                              -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Custom Geometric SVG Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center shadow-sm group-hover:bg-navy-700 transition-colors">
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Outer Engineering Hexagon Frame -->
+              <path d="M20 3L35 11.5V28.5L20 37L5 28.5V11.5L20 3Z" stroke="#F59E0B" stroke-width="2.2" stroke-linejoin="round"/>
+              <!-- Geometric "J" & "B" Monogram -->
+              <path d="M15 13V23.5C15 25.433 13.433 27 11.5 27H10.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M20 13H25.5C27.1569 13 28.5 14.3431 28.5 16C28.5 17.6569 27.1569 19 25.5 19H20V13Z" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 19H26C27.6569 19 29 20.3431 29 22C29 23.6569 27.6569 25 26 25H20V19Z" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+              <!-- Subtle Solar Lightning Spark -->
+              <path d="M21 7.5L18.5 11.5H21.5L19.5 15" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-xl tracking-tight text-navy-900 leading-none">
+              JB <span class="text-navy-700">SOLUTION</span>
+            </span>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-amber-600 mt-1">
+              Solar &amp; Power Eng.
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <a href="#home" class="hover:text-navy-700 transition-colors">Home</a>
+          <a href="#packages" class="hover:text-navy-700 transition-colors">Solar Packages</a>
+          <a href="#products" class="hover:text-navy-700 transition-colors">Products</a>
+          <a href="#calculator" class="hover:text-navy-700 transition-colors flex items-center gap-1.5">
+            <span>Load Calculator</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase bg-emerald-500/15 text-emerald-600 rounded-md">Tool</span>
+          </a>
+          <a href="#projects" class="hover:text-navy-700 transition-colors">Projects</a>
+          <a href="#about" class="hover:text-navy-700 transition-colors">About</a>
+          <a href="#contact" class="hover:text-navy-700 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-sm shadow-amber-glow transition-all transform hover:-translate-y-0.5">
+            Get a Quote
+            <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100 transition-colors">
+            <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-1 shadow-xl">
+      <a href="#home" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Home</a>
+      <a href="#packages" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Solar Packages</a>
+      <a href="#products" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Products &amp; Services</a>
+      <a href="#calculator" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Interactive Load Calculator</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Completed Projects</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">About JB Solution</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-slate-50">Contact</a>
+      <div class="pt-3">
+        <a href="#contact" class="mobile-nav-link flex items-center justify-center w-full py-3.5 px-5 rounded-xl bg-amber-500 text-navy-900 font-bold text-base shadow-md">
+          Get a Free Quote &amp; Site Audit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION                                                       -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative hero-gradient text-white overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <!-- Decorative Engineering Background Grid -->
+    <div class="absolute inset-0 bg-engineering-grid opacity-20 pointer-events-none"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-10 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Copy & Dual CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+            <span class="text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+              Precision Solar &amp; Electrical Engineering
+            </span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.12]">
+            Uninterrupted Power. <br class="hidden sm:inline" />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-500 to-yellow-300">
+              Engineered for You.
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Eliminate blackouts, noisy generators, and unpredictable fuel expenses. JB Solution designs and installs high-efficiency 24/7 hybrid solar and lithium storage systems built for modern homes, offices, and commercial facilities.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#calculator" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-base shadow-amber-glow transition-all transform hover:-translate-y-0.5">
+              <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+              </svg>
+              Calculate Your Load
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base backdrop-blur-sm transition-all">
+              Request a Free Quote
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-white">Certified Engineers</p>
+                <p class="text-xs text-slate-400">COREN &amp; NEMSA Compliant</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-white">Genuine Tier-1 Gear</p>
+                <p class="text-xs text-slate-400">Verified OEM Warranties</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/15 border border-blue-400/30 flex items-center justify-center text-blue-300 shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-white">24/7 Support</p>
+                <p class="text-xs text-slate-400">Rapid Maintenance &amp; Care</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Engineering Telemetry & System Preview Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-slate-900/90 border border-slate-700/80 p-6 sm:p-7 shadow-2xl backdrop-blur-md">
+            <!-- Header Bar -->
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+              <div class="flex items-center gap-2.5">
+                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-300">JB Hybrid Telemetry Live</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold">
+                100% Grid Independent
+              </span>
+            </div>
+
+            <!-- Real-time Simulated Power Flow Graphic -->
+            <div class="my-6 space-y-5">
+              <!-- Solar Array Output -->
+              <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/60 flex items-center justify-between">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs text-slate-400 font-medium">Monocrystalline Array</p>
+                    <p class="text-base font-bold text-white">6.6 kWp Solar Harvest</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <span class="text-lg font-display font-extrabold text-amber-400">5,420 W</span>
+                  <p class="text-[11px] text-emerald-400 font-medium">MPPT Optimal</p>
+                </div>
+              </div>
+
+              <!-- LiFePO4 Battery Storage -->
+              <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                <div class="flex items-center justify-between mb-2.5">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-400 font-medium">LiFePO4 Wall Battery</p>
+                      <p class="text-sm font-bold text-white">10.24 kWh Smart BMS</p>
+                    </div>
+                  </div>
+                  <span class="text-base font-display font-extrabold text-emerald-400">98% Charged</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-700 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-emerald-500 to-emerald-400 rounded-full" style="width: 98%"></div>
+                </div>
+              </div>
+
+              <!-- Key Metrics Grid -->
+              <div class="grid grid-cols-2 gap-3.5">
+                <div class="p-3.5 rounded-xl bg-navy-950/70 border border-slate-800">
+                  <p class="text-xs text-slate-400">Switchover Time</p>
+                  <p class="text-xl font-display font-extrabold text-white mt-0.5">&lt; 10 ms</p>
+                  <p class="text-[11px] text-slate-400 mt-0.5">Zero PC/AC reboot</p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-navy-950/70 border border-slate-800">
+                  <p class="text-xs text-slate-400">Fuel Cost Reduction</p>
+                  <p class="text-xl font-display font-extrabold text-emerald-400 mt-0.5">Up to 85%</p>
+                  <p class="text-[11px] text-slate-400 mt-0.5">2.5–3.5 Yr ROI</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Quick Action -->
+            <a href="#packages" class="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-navy-700/60 hover:bg-navy-700 border border-blue-400/20 text-sm font-semibold text-white transition-colors">
+              <span>Explore Turnkey Solar Packages</span>
+              <span class="text-amber-400 font-bold">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. INTERACTIVE SOLAR LOAD CALCULATOR                                  -->
+  <!-- ===================================================================== -->
+  <section id="calculator" class="py-20 lg:py-24 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-navy-700/10 text-navy-700 text-xs font-bold uppercase tracking-wider mb-3">
+          Interactive Engineering Sizing Tool
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Calculate Your Exact Solar Load
+        </h2>
+        <p class="mt-3 text-base sm:text-lg text-slate-600">
+          Select the appliances you want to power simultaneously. Our engineering algorithm computes your total running wattage, recommends the ideal inverter &amp; lithium battery bank, and prepares a custom quote.
+        </p>
+      </div>
+
+      <!-- Calculator Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left: Appliance Selector Cards (7 cols) -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-7 shadow-soft">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-5 border-b border-slate-100">
+            <div>
+              <h3 class="font-display font-bold text-lg text-navy-900">Select Your Appliances</h3>
+              <p class="text-xs text-slate-500">Adjust quantities using + / − buttons</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="preset-home-btn" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-navy-900 transition-colors">
+                Preset: 3-Bed Home
+              </button>
+              <button type="button" id="reset-calc-btn" class="px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-red-50 hover:text-red-600 hover:border-red-200 text-xs font-semibold text-slate-600 transition-colors">
+                Reset All
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Appliance List Container -->
+          <div id="appliance-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- Rendered by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Right: Live Engineering Recommendation Panel (5 cols) -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="rounded-2xl bg-navy-900 text-white p-6 sm:p-8 shadow-xl border border-slate-800">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">System Sizing Output</span>
+              <span id="calc-load-status" class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-400 text-xs font-bold">
+                Ready to Size
+              </span>
+            </div>
+
+            <!-- Total Wattage Display -->
+            <div class="my-6">
+              <p class="text-sm text-slate-400 font-medium">Total Running Load</p>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span id="total-watts" class="font-display font-extrabold text-4xl sm:text-5xl text-white">0</span>
+                <span class="text-lg font-bold text-amber-400">Watts</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1.5">
+                Includes 25% engineering surge &amp; power-factor safety headroom.
+              </p>
+            </div>
+
+            <!-- Recommended Specs Box -->
+            <div class="space-y-3.5 bg-slate-800/70 rounded-xl p-4 sm:p-5 border border-slate-700/70">
+              <div class="flex items-center justify-between">
+                <span class="text-xs sm:text-sm text-slate-300">Recommended Inverter</span>
+                <span id="rec-inverter" class="font-display font-extrabold text-base sm:text-lg text-amber-400">
+                  1.5 kVA Pure Sine
+                </span>
+              </div>
+              <div class="border-t border-slate-700/70 pt-3 flex items-center justify-between">
+                <span class="text-xs sm:text-sm text-slate-300">Suggested Battery Bank</span>
+                <span id="rec-battery" class="font-display font-bold text-sm sm:text-base text-white">
+                  2.5 kWh LiFePO4
+                </span>
+              </div>
+              <div class="border-t border-slate-700/70 pt-3 flex items-center justify-between">
+                <span class="text-xs sm:text-sm text-slate-300">Recommended Solar Array</span>
+                <span id="rec-panels" class="font-display font-bold text-sm sm:text-base text-emerald-400">
+                  2 &times; 550W Mono Panels
+                </span>
+              </div>
+            </div>
+
+            <!-- Selected Breakdown Preview -->
+            <div class="mt-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Selected Load Summary</p>
+              <div id="selected-summary-tags" class="min-h-[38px] flex flex-wrap gap-1.5 text-xs text-slate-300">
+                <span class="text-slate-500 italic">Add appliances on the left to build your load profile...</span>
+              </div>
+            </div>
+
+            <!-- Pre-fill Quote CTA -->
+            <button type="button" id="apply-calc-quote-btn" class="mt-6 w-full py-4 px-6 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-base shadow-amber-glow transition-all flex items-center justify-center gap-2">
+              <span>Request Quote for This Setup</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. TURNKEY SOLAR PACKAGES                                             -->
+  <!-- ===================================================================== -->
+  <section id="packages" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/15 text-amber-600 text-xs font-bold uppercase tracking-wider mb-3">
+          Transparent Turnkey Systems
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Engineered Solar Packages
+        </h2>
+        <p class="mt-3 text-base sm:text-lg text-slate-600">
+          Every JB Solution package includes genuine Tier-1 panels, hybrid inverter, smart lithium storage, DC/AC surge protection, and certified installation.
+        </p>
+      </div>
+
+      <!-- 3 Package Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Tier 1: Starter / Apartment Backup -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-7 sm:p-8 flex flex-col justify-between hover:shadow-soft transition-shadow">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy-900/10 text-navy-900 text-xs font-bold uppercase">
+                Starter / Apartment
+              </span>
+              <span class="text-xs font-semibold text-emerald-600 bg-emerald-500/10 px-2.5 py-1 rounded-md">
+                2–5 Yr Warranty
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-navy-900">
+              1.5kVA – 3.5kVA Backup
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Ideal for apartments, home offices, and retail shops needing uninterrupted essential power.
+            </p>
+
+            <div class="my-6 p-4 rounded-xl bg-white border border-slate-200/80">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">System Architecture</p>
+              <p class="text-sm font-bold text-navy-900 mt-1">1.5kVA/3.5kVA Hybrid Inverter + 2.5kWh–5kWh LiFePO4 + 1.1kWp–2.2kWp Solar</p>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-navy-900">What It Powers:</p>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>10–18 LED Lighting Points &amp; Security Lights</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>3–4 Ceiling or Standing Fans</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Smart TVs, Decoder, Starlink / Wi-Fi Router</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Laptops, Workstations &amp; POS Terminals</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Energy-Saving Bedside Fridge (on 3.5kVA)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-7 mt-7 border-t border-slate-200">
+            <button type="button" data-package="Starter / Apartment Backup (1.5kVA - 3.5kVA)" class="select-package-btn w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-700 text-white font-bold text-sm transition-colors">
+              Select Starter Package
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier 2: Standard Home & Office (Featured) -->
+        <div class="relative rounded-2xl bg-navy-900 text-white border-2 border-amber-500 p-7 sm:p-8 flex flex-col justify-between shadow-2xl lg:-translate-y-2">
+          <!-- Most Popular Badge -->
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-amber-500 text-navy-900 text-xs font-extrabold uppercase tracking-wider shadow-md">
+            Most Popular Choice
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 mt-1">
+              <span class="px-3 py-1 rounded-lg bg-white/10 text-amber-400 text-xs font-bold uppercase">
+                Standard Home &amp; Office
+              </span>
+              <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-md">
+                5-Yr Full Warranty
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-white">
+              5kVA – 10kVA Hybrid Pro
+            </h3>
+            <p class="text-sm text-slate-300 mt-2">
+              Complete 24/7 lifestyle independence for duplexes, family homes, and growing SME offices.
+            </p>
+
+            <div class="my-6 p-4 rounded-xl bg-slate-800/80 border border-slate-700">
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-400">System Architecture</p>
+              <p class="text-sm font-bold text-white mt-1">5kVA–10kVA Smart Hybrid + 5kWh–15kWh LiFePO4 + 4.4kWp–8.8kWp Tier-1 Solar</p>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-400">What It Powers:</p>
+              <ul class="space-y-2.5 text-sm text-slate-200">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Everything in Starter Package across whole building</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Double-Door Refrigerators &amp; Deep Freezers</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>1HP – 1.5HP Borehole Water Pumping Machine</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>1 to 3 Inverter Air Conditioners (1.5HP)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Mobile App Remote Monitoring &amp; Auto-Switch</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-7 mt-7 border-t border-slate-800">
+            <button type="button" data-package="Standard Home & Office (5kVA - 10kVA Hybrid)" class="select-package-btn w-full py-4 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-extrabold text-sm shadow-amber-glow transition-all">
+              Select Hybrid Pro Package
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier 3: Commercial & Heavy-Duty -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200 p-7 sm:p-8 flex flex-col justify-between hover:shadow-soft transition-shadow">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-navy-700/10 text-navy-700 text-xs font-bold uppercase">
+                Commercial &amp; Industrial
+              </span>
+              <span class="text-xs font-semibold text-emerald-600 bg-emerald-500/10 px-2.5 py-1 rounded-md">
+                5–10 Yr Warranty
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-2xl text-navy-900">
+              15kVA+ Three-Phase
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Heavy-duty three-phase microgrids for clinics, schools, hotels, cold rooms, and corporate offices.
+            </p>
+
+            <div class="my-6 p-4 rounded-xl bg-white border border-slate-200/80">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">System Architecture</p>
+              <p class="text-sm font-bold text-navy-900 mt-1">15kVA–100kVA+ 3-Phase Hybrid + Rack LiFePO4 Storage + Commercial Roof/Carport Array</p>
+            </div>
+
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-navy-900">What It Powers:</p>
+              <ul class="space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Full Facility Operations, Labs &amp; Medical Equipment</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Multiple HVAC / Central Air Conditioning Units</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Three-Phase Motors, Servers &amp; Cold Storage</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Generator Auto-Sync &amp; Peak Shaving Control</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Dedicated SLA Preventive Maintenance Plan</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-7 mt-7 border-t border-slate-200">
+            <button type="button" data-package="Commercial & Heavy-Duty (15kVA+ Three-Phase)" class="select-package-btn w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-700 text-white font-bold text-sm transition-colors">
+              Request Commercial Audit
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. PRODUCT CATEGORIES & ENGINEERING SERVICES                          -->
+  <!-- ===================================================================== -->
+  <section id="products" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Products Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-navy-700/10 text-navy-700 text-xs font-bold uppercase tracking-wider mb-3">
+            Genuine Hardware Supply
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+            Tier-1 Solar Components
+          </h2>
+        </div>
+        <p class="text-slate-600 max-w-md text-sm sm:text-base">
+          We source factory-verified components engineered for high ambient temperatures and long cycle life.
+        </p>
+      </div>
+
+      <!-- 4 Product Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+        
+        <!-- Product 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 hover:border-amber-500/60 hover:shadow-soft transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16M9 3v18M15 3v18"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Monocrystalline Panels</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            High-efficiency N-Type &amp; Half-Cut PERC modules (450W–600W) with superior low-light harvest and 25-year linear output warranty.
+          </p>
+          <span class="inline-block mt-4 text-xs font-bold text-emerald-600">21.5%+ Module Efficiency</span>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 hover:border-amber-500/60 hover:shadow-soft transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Hybrid &amp; Pure Sine Inverters</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Smart MPPT hybrid inverters (1.5kVA to 100kVA+) with seamless grid/generator blending, Wi-Fi telemetry, and surge tolerance.
+          </p>
+          <span class="inline-block mt-4 text-xs font-bold text-emerald-600">Single &amp; Three-Phase</span>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 hover:border-amber-500/60 hover:shadow-soft transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">LiFePO4 &amp; Deep-Cycle Storage</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Grade-A Lithium Iron Phosphate wall-mount &amp; rack batteries (6,000+ cycles at 80% DoD) plus heavy-duty tubular gel options.
+          </p>
+          <span class="inline-block mt-4 text-xs font-bold text-emerald-600">10+ Year Design Lifespan</span>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 hover:border-amber-500/60 hover:shadow-soft transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900">MPPT &amp; Surge Protection</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Industrial DC/AC SPD lightning arrestors, AVS voltage stabilizers, smart changeover switches, and copper earthing kits.
+          </p>
+          <span class="inline-block mt-4 text-xs font-bold text-emerald-600">IEC Safety Certified</span>
+        </div>
+
+      </div>
+
+      <!-- Engineering Services Section -->
+      <div class="rounded-3xl bg-navy-900 text-white p-8 sm:p-10 lg:p-12">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">End-to-End Electrical Engineering</span>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl mt-2">
+            Professional Engineering Services
+          </h3>
+          <p class="text-slate-300 text-sm sm:text-base mt-2">
+            Beyond equipment supply, our certified electrical engineers guarantee code-compliant wiring, neat trunking, and long-term reliability.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <div class="p-6 rounded-2xl bg-slate-800/75 border border-slate-700/80">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 font-display font-extrabold text-lg flex items-center justify-center mb-4">
+              01
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Energy Audits &amp; Load Sizing</h4>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              On-site clamp-meter diagnostics, phase balancing, roof shading analysis, and precision ROI modeling before you spend a dime.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="p-6 rounded-2xl bg-slate-800/75 border border-slate-700/80">
+            <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 font-display font-extrabold text-lg flex items-center justify-center mb-4">
+              02
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Turnkey Installation</h4>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Anodized aluminum roof mounting, UV-resistant DC cabling, dedicated earthing pits, neat DB integration, and user training.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="p-6 rounded-2xl bg-slate-800/75 border border-slate-700/80">
+            <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-300 font-display font-extrabold text-lg flex items-center justify-center mb-4">
+              03
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Preventive Maintenance &amp; Repairs</h4>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Scheduled panel cleaning, thermal terminal inspection, BMS firmware updates, inverter troubleshooting, and battery health audits.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. COMPLETED PROJECTS PORTFOLIO (FILTERABLE GALLERY)                  -->
+  <!-- ===================================================================== -->
+  <section id="projects" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 text-xs font-bold uppercase tracking-wider mb-3">
+            Proven Track Record
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+            Completed Solar Installations
+          </h2>
+          <p class="mt-2 text-slate-600 text-base max-w-xl">
+            Explore real residential and commercial power systems engineered and commissioned by JB Solution.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="inline-flex p-1.5 rounded-xl bg-slate-100 border border-slate-200 self-start">
+          <button type="button" data-filter="all" class="project-filter-btn active px-4 py-2 rounded-lg text-sm font-bold bg-navy-900 text-white shadow-sm transition-all">
+            All Projects
+          </button>
+          <button type="button" data-filter="residential" class="project-filter-btn px-4 py-2 rounded-lg text-sm font-bold text-slate-600 hover:text-navy-900 transition-all">
+            Residential
+          </button>
+          <button type="button" data-filter="commercial" class="project-filter-btn px-4 py-2 rounded-lg text-sm font-bold text-slate-600 hover:text-navy-900 transition-all">
+            Commercial
+          </button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- Project 1: Residential -->
+        <article data-category="residential" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=80" alt="5kVA Hybrid Solar Installation on Modern Duplex Roof" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/0F172A/F59E0B?text=5kVA+Residential+Solar'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-900/90 text-amber-400 text-xs font-bold backdrop-blur-sm">
+              Residential
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Lekki Phase 1, Lagos</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              5kVA Hybrid Inverter + 5kWh Lithium Battery
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Powers a 4-bedroom duplex including 2 inverter ACs, refrigerator, freezer, lighting, and home office 24/7.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 4.4kWp Mono</span>
+              <span class="text-navy-900 font-bold">Zero Generator Use</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Commercial -->
+        <article data-category="commercial" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80" alt="20kVA Three-Phase Commercial Solar Array" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/1E3A8A/FFFFFF?text=20kVA+Commercial+Solar'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-amber-500 text-navy-900 text-xs font-bold">
+              Commercial
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Ikeja GRA, Lagos</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              20kVA Three-Phase Hybrid + 30kWh LiFePO4
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Uninterrupted surgical, diagnostic lab, and cold-chain power for a 24-hour multi-specialist medical center.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 16.5kWp Roof</span>
+              <span class="text-navy-900 font-bold">78% Diesel Savings</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Residential -->
+        <article data-category="residential" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=900&q=80" alt="10kVA Residential Solar & Lithium Wall System" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/0F172A/10B981?text=10kVA+Hybrid+Home'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-900/90 text-amber-400 text-xs font-bold backdrop-blur-sm">
+              Residential
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Maitama, Abuja</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              10kVA Smart Hybrid + 15kWh Lithium Bank
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Whole-home autonomous energy system supporting 4 inverter ACs, borehole pump, laundry, and perimeter security.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 8.8kWp N-Type</span>
+              <span class="text-navy-900 font-bold">24/7 Autonomous</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Commercial -->
+        <article data-category="commercial" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=900&q=80" alt="15kVA Office & Co-working Solar Microgrid" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/1E3A8A/F59E0B?text=15kVA+Office+Grid'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-amber-500 text-navy-900 text-xs font-bold">
+              Commercial
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Victoria Island, Lagos</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              15kVA Hybrid + 20kWh Rack Storage — Tech Hub
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Powers 45 workstations, server racks, fiber links, and conference room HVAC with &lt;10ms seamless switchover.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 11kWp Mono</span>
+              <span class="text-navy-900 font-bold">99.98% Uptime</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Residential -->
+        <article data-category="residential" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=900&q=80" alt="3.5kVA Apartment Solar System" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/0F172A/FFFFFF?text=3.5kVA+Apartment+System'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-900/90 text-amber-400 text-xs font-bold backdrop-blur-sm">
+              Residential
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">Bodija, Ibadan</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              3.5kVA Pure Sine Hybrid + 5kWh LiFePO4
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Compact wall-mounted apartment backup powering all lights, 4 ceiling fans, smart TVs, Starlink, and fridge.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 2.2kWp Mono</span>
+              <span class="text-navy-900 font-bold">Installed in 1 Day</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Commercial -->
+        <article data-category="commercial" class="project-card group rounded-2xl overflow-hidden border border-slate-200 bg-white hover:shadow-soft transition-all">
+          <div class="relative h-56 bg-navy-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=900&q=80" alt="30kVA School Campus Solar Installation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x500/1E3A8A/10B981?text=30kVA+School+Campus'" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-amber-500 text-navy-900 text-xs font-bold">
+              Commercial
+            </span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600">GRA Phase 2, Port Harcourt</p>
+            <h3 class="font-display font-bold text-lg text-navy-900 mt-1">
+              30kVA Three-Phase Microgrid — Academy Campus
+            </h3>
+            <p class="text-sm text-slate-600 mt-2">
+              Powers ICT computer labs, administrative block, classrooms, and campus security lighting with zero noise pollution.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Array: 24kWp Roof</span>
+              <span class="text-navy-900 font-bold">2.8 Yr Payback</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. ABOUT JB SOLUTION (MISSION, VISION & WHY CHOOSE US)                -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-20 lg:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Story & Mission/Vision Cards -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-navy-700/10 text-navy-700 text-xs font-bold uppercase tracking-wider">
+            About JB Solution
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+            Engineering Discipline Meets Clean Energy Independence
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            Too many solar installations fail prematurely due to undersized cables, counterfeit batteries, or guesswork load calculations. At <strong class="text-navy-900">JB Solution</strong>, every project begins with rigorous electrical load auditing, thermal protection design, and verified Tier-1 hardware.
+          </p>
+
+          <!-- Mission & Vision Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+            <!-- Mission -->
+            <div class="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-soft">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-extrabold text-lg text-navy-900">Our Mission</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                To deliver safe, efficient, and durable solar energy systems through precision engineering, genuine components, and responsive after-sales support—empowering homes and businesses to achieve true energy independence.
+              </p>
+            </div>
+
+            <!-- Vision -->
+            <div class="p-6 rounded-2xl bg-navy-900 text-white shadow-soft">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-extrabold text-lg text-white">Our Vision</h3>
+              <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                To be the most trusted solar and power engineering brand, setting the standard for clean, reliable, and accessible energy solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Why Choose Us Pillar List -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-7 sm:p-8 shadow-soft space-y-6">
+          <h3 class="font-display font-extrabold text-xl text-navy-900 border-b border-slate-100 pb-4">
+            The JB Solution Standard
+          </h3>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center font-bold shrink-0">
+              01
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-base text-navy-900">Zero Guesswork Load Audits</h4>
+              <p class="text-sm text-slate-600 mt-1">We measure surge currents and duty cycles so your inverter never trips under inductive loads like pumps or ACs.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 flex items-center justify-center font-bold shrink-0">
+              02
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-base text-navy-900">100% Pure Copper &amp; Surge Safety</h4>
+              <p class="text-sm text-slate-600 mt-1">Every installation features pure copper cabling, dedicated DC/AC breakers, lightning arrestors, and earth bonding.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-navy-700/10 text-navy-700 flex items-center justify-center font-bold shrink-0">
+              03
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-base text-navy-900">Backed by Real Local Warranties</h4>
+              <p class="text-sm text-slate-600 mt-1">Direct manufacturer warranty support plus rapid-response field technicians whenever you need assistance.</p>
+            </div>
+          </div>
+
+          <!-- Stats Strip -->
+          <div class="grid grid-cols-3 gap-3 pt-4 border-t border-slate-100 text-center">
+            <div>
+              <p class="font-display font-extrabold text-2xl text-navy-900">350+</p>
+              <p class="text-xs text-slate-500 font-medium">Systems Installed</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl text-emerald-600">2.4MW</p>
+              <p class="text-xs text-slate-500 font-medium">Clean Capacity</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl text-amber-600">99.4%</p>
+              <p class="text-xs text-slate-500 font-medium">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. TESTIMONIALS & FAQ ACCORDION                                       -->
+  <!-- ===================================================================== -->
+  <section class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Testimonials -->
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/15 text-amber-600 text-xs font-bold uppercase tracking-wider mb-3">
+          Client Feedback
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Trusted by Homeowners &amp; Businesses
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-20">
+        <!-- Review 1 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 mb-4" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <p class="text-sm sm:text-base text-slate-700 italic leading-relaxed">
+              &ldquo;JB Solution installed our 10kVA hybrid system with 15kWh lithium storage eight months ago. We haven&rsquo;t started our diesel generator once since commissioning—even with three ACs running.&rdquo;
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold text-sm flex items-center justify-center">
+              AO
+            </div>
+            <div>
+              <p class="font-display font-bold text-sm text-navy-900">Engr. Ayobami</p>
+              <p class="text-xs text-slate-500">Homeowner, Ilorin phase 1</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 mb-4" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <p class="text-sm sm:text-base text-slate-700 italic leading-relaxed">
+              &ldquo;Their engineering team conducted a thorough load audit of our diagnostic clinic before recommending a 20kVA three-phase setup. Our monthly fuel spend dropped by nearly 80%.&rdquo;
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-navy-700 text-white font-bold text-sm flex items-center justify-center">
+              CN
+            </div>
+            <div>
+              <p class="font-display font-bold text-sm text-navy-900">Dr. Olamide</p>
+              <p class="text-xs text-slate-500">Medical Director, Ilorin phase 2</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 mb-4" aria-label="5 out of 5 stars">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+            <p class="text-sm sm:text-base text-slate-700 italic leading-relaxed">
+              &ldquo;Very neat trunking, genuine Tier-1 panels, and prompt WhatsApp support whenever I want to check system settings on the mobile app. Truly professional engineers.&rdquo;
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200/80 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center">
+              IM
+            </div>
+            <div>
+              <p class="font-display font-bold text-sm text-navy-900">Kristininumi</p>
+              <p class="text-xs text-slate-500">Operations Lead, Abuja</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-8">
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900">
+            Frequently Asked Questions
+          </h3>
+          <p class="text-sm sm:text-base text-slate-600 mt-2">
+            Clear engineering answers before you invest in solar power.
+          </p>
+        </div>
+
+        <div class="space-y-3.5" id="faq-accordion">
+          <!-- FAQ 1 -->
+          <div class="faq-item active rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-display font-bold text-base text-navy-900 hover:bg-slate-100/70 transition-colors">
+              <span>How long does a typical solar installation take?</span>
+              <svg class="faq-icon w-5 h-5 text-navy-700 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Residential systems (1.5kVA to 10kVA) are typically installed, tested, and commissioned within <strong>1 to 2 working days</strong> after site audit approval. Commercial three-phase installations (15kVA+) take <strong>3 to 7 working days</strong> depending on roof mounting complexity.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-display font-bold text-base text-navy-900 hover:bg-slate-100/70 transition-colors">
+              <span>What is the lifespan of LiFePO4 Lithium batteries vs. Tubular batteries?</span>
+              <svg class="faq-icon w-5 h-5 text-navy-700 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                Our Grade-A Lithium Iron Phosphate (LiFePO4) batteries are rated for <strong>6,000+ charge cycles</strong>, giving you <strong>10 to 12 years</strong> of daily service with 80%+ depth of discharge. Traditional lead-acid/tubular batteries typically last 2 to 3 years.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-display font-bold text-base text-navy-900 hover:bg-slate-100/70 transition-colors">
+              <span>What warranties come with a JB Solution installation?</span>
+              <svg class="faq-icon w-5 h-5 text-navy-700 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                We provide a <strong>25-year linear power output warranty</strong> on Tier-1 monocrystalline solar panels, <strong>5 to 10 years warranty</strong> on LiFePO4 lithium batteries, <strong>2 to 5 years warranty</strong> on hybrid inverters, and a <strong>1-year workmanship guarantee</strong> on all electrical wiring and mounting.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item rounded-2xl border border-slate-200 bg-slate-50/70 overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-left font-display font-bold text-base text-navy-900 hover:bg-slate-100/70 transition-colors">
+              <span>How does the site inspection and payment process work?</span>
+              <svg class="faq-icon w-5 h-5 text-navy-700 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 pb-5 text-sm text-slate-600 leading-relaxed">
+                First, submit your load estimate or book a site audit below. Our engineer inspects your distribution board and roof, then issues an itemized fixed-price proposal. Standard milestone terms are 70% mobilization upon hardware delivery and 30% upon successful commissioning.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. QUOTE & SITE INSPECTION BOOKING FORM                               -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-20 lg:py-24 bg-navy-900 text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-engineering-grid opacity-15 pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left Contact Info & Direct Channels -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/20 text-amber-400 text-xs font-bold uppercase tracking-wider">
+            Get Started Today
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
+            Request a Free Quote or Book a Site Audit
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            Ready for 24/7 uninterrupted power? Fill out the engineering request form and a JB Solution specialist will respond within 2 business hours with a tailored system proposal.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-800/70 border border-slate-700/70">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-medium">Engineering Desk &amp; WhatsApp</p>
+                <p class="text-base font-bold text-white mt-0.5">+234 (0) 708 203 6155</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-800/70 border border-slate-700/70">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-medium">Project Quotes &amp; Audits</p>
+                <p class="text-base font-bold text-white mt-0.5">projects@jbsolution.energy</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-800/70 border border-slate-700/70">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-300 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400 font-medium">Head Office &amp; Showroom</p>
+                <p class="text-sm font-bold text-white mt-0.5">Checking Point, Ilorin, Kwara State</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Quote Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl bg-white text-navy-900 p-6 sm:p-9 shadow-2xl">
+            <form id="quote-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="client-name" class="block text-sm font-bold text-navy-900 mb-1.5">Full Name *</label>
+                  <input type="text" id="client-name" name="name" required placeholder="e.g., ige" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                </div>
+
+                <div>
+                  <label for="client-phone" class="block text-sm font-bold text-navy-900 mb-1.5">Phone / WhatsApp Number *</label>
+                  <input type="tel" id="client-phone" name="phone" required placeholder="e.g., 0803 000 0000" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="client-location" class="block text-sm font-bold text-navy-900 mb-1.5">City / Site Location *</label>
+                  <input type="text" id="client-location" name="location" required placeholder="e.g., Ikeja, Lagos / Wuse 2, Abuja" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+                </div>
+
+                <div>
+                  <label for="property-type" class="block text-sm font-bold text-navy-900 mb-1.5">Property Type</label>
+                  <select id="property-type" name="propertyType" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 bg-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                    <option value="Residential Home / Apartment">Residential Home / Apartment</option>
+                    <option value="Office / Retail Space">Office / Retail Space</option>
+                    <option value="Commercial / Clinic / School">Commercial / Clinic / School</option>
+                    <option value="Industrial / Warehouse">Industrial / Warehouse</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="system-interest" class="block text-sm font-bold text-navy-900 mb-1.5">System Interest / Package</label>
+                <select id="system-interest" name="systemInterest" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 bg-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+                  <option value="Custom Calculated Setup">Custom Calculated Setup (From Load Calculator)</option>
+                  <option value="Starter / Apartment Backup (1.5kVA - 3.5kVA)">Starter / Apartment Backup (1.5kVA – 3.5kVA)</option>
+                  <option value="Standard Home & Office (5kVA - 10kVA Hybrid)">Standard Home &amp; Office (5kVA – 10kVA Hybrid)</option>
+                  <option value="Commercial & Heavy-Duty (15kVA+ Three-Phase)">Commercial &amp; Heavy-Duty (15kVA+ Three-Phase)</option>
+                  <option value="Site Audit & Energy Consultation Only">Site Audit &amp; Energy Consultation Only</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="project-notes" class="block text-sm font-bold text-navy-900 mb-1.5">
+                  Appliances to Power / Project Notes
+                </label>
+                <textarea id="project-notes" name="notes" rows="3" placeholder="Tell us what appliances you want to run, or use our Load Calculator above to auto-fill..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500"></textarea>
+              </div>
+
+              <!-- Validation Error Message Box -->
+              <div id="form-error-box" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-medium">
+                Please enter your Name, Phone/WhatsApp number, and Location so our engineers can reach you.
+              </div>
+
+              <!-- Submit Buttons -->
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button type="submit" class="flex-1 py-4 px-6 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-extrabold text-base shadow-amber-glow transition-all">
+                  Submit Quote &amp; Audit Request
+                </button>
+                <button type="button" id="send-whatsapp-quote-btn" class="py-4 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                  </svg>
+                  <span>Send via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation Message Box (Hidden until submitted) -->
+            <div id="form-success-box" class="hidden text-center py-8 space-y-4">
+              <div class="w-16 h-16 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center mx-auto">
+                <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+              </div>
+              <h3 class="font-display font-extrabold text-2xl text-navy-900">
+                Engineering Request Received!
+              </h3>
+              <p id="success-summary-text" class="text-sm sm:text-base text-slate-600 max-w-md mx-auto">
+                Thank you! A JB Solution solar engineer is reviewing your system requirements and will contact you shortly.
+              </p>
+              <div class="pt-2">
+                <button type="button" id="reset-form-btn" class="px-5 py-2.5 rounded-xl bg-navy-900 text-white text-sm font-bold hover:bg-navy-700 transition-colors">
+                  Submit Another Request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. FOOTER                                                            -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy-950 text-slate-400 pt-16 pb-10 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-navy-900 border border-slate-700 flex items-center justify-center">
+              <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 3L35 11.5V28.5L20 37L5 28.5V11.5L20 3Z" stroke="#F59E0B" stroke-width="2.2"/>
+                <path d="M15 13V23.5C15 25.433 13.433 27 11.5 27H10.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M20 13H25.5C27.1569 13 28.5 14.3431 28.5 16C28.5 17.6569 27.1569 19 25.5 19H20V13Z" stroke="#FFFFFF" stroke-width="2.4"/>
+                <path d="M20 19H26C27.6569 19 29 20.3431 29 22C29 23.6569 27.6569 25 26 25H20V19Z" stroke="#FFFFFF" stroke-width="2.4"/>
+              </svg>
+            </div>
+            <span class="font-display font-extrabold text-lg text-white">JB SOLUTION</span>
+          </div>
+          <p class="text-sm leading-relaxed">
+            Uninterrupted Power. Engineered for You. Residential and commercial solar power, hybrid inverters, and precision electrical engineering.
+          </p>
+          <p class="text-xs text-emerald-400 font-semibold">
+            Certified Tier-1 Solar &amp; LiFePO4 Integrator
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+            <li><a href="#packages" class="hover:text-amber-400 transition-colors">Solar Packages</a></li>
+            <li><a href="#calculator" class="hover:text-amber-400 transition-colors">Interactive Load Calculator</a></li>
+            <li><a href="#projects" class="hover:text-amber-400 transition-colors">Completed Projects</a></li>
+            <li><a href="#about" class="hover:text-amber-400 transition-colors">About JB Solution</a></li>
+          </ul>
+        </div>
+
+        <!-- Business Hours & Warranty -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Hours &amp; Warranty</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>Mon – Fri: 8:00 AM – 6:00 PM</li>
+            <li>Saturday: 9:00 AM – 4:00 PM</li>
+            <li>24/7 Emergency Support for SLA Clients</li>
+            <li class="pt-1 text-xs text-slate-400">
+              All turnkey systems include written OEM component warranties (up to 25 yrs panels / 10 yrs lithium) and 1-yr workmanship guarantee.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Engineering</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>Checking Point, Ilorin, Kwara State</li>
+            <li>Phone: +234 (0) 708 203 6155</li>
+            <li>Email: ayobamiolamide08@gmail.com-</li>
+            <li class="pt-2">
+              <a href="#contact" class="inline-flex items-center text-amber-400 font-bold hover:underline">
+                Book a Site Inspection &rarr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="current-year">2026</span> JB Solution Power &amp; Electrical Engineering. All rights reserved.</p>
+        <p>Engineered for Reliability &bull; Clean Energy Solutions</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- PERSISTENT FLOATING WHATSAPP CHAT BUTTON                              -->
+  <!-- ===================================================================== -->
+  <a href="https://wa.me/2347082036155?text=Hello%20JB%20Solution%2C%20I%20would%20like%20a%20solar%20consultation%20and%20quote." target="_blank" rel="noopener noreferrer" aria-label="Chat with JB Solution on WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 px-4 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-2xl animate-subtle-pulse transition-colors">
+    <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span class="hidden sm:inline">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- MODULAR INTERACTIVE JAVASCRIPT                                        -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current copyright year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      /* ------------------------------------------------------------------- */
+      /* 1. MOBILE NAVIGATION TOGGLE                                         */
+      /* ------------------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        const shouldOpen = forceClose ? false : isHidden;
+        mobileMenu.classList.toggle('hidden', !shouldOpen);
+        iconOpen.classList.toggle('hidden', shouldOpen);
+        iconClose.classList.toggle('hidden', !shouldOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
+      }
+
+      mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      /* ------------------------------------------------------------------- */
+      /* 2. INTERACTIVE SOLAR LOAD CALCULATOR                                */
+      /* ------------------------------------------------------------------- */
+      const appliances = [
+        { id: 'led', name: 'LED Bulbs', watts: 15, qty: 8, icon: '💡' },
+        { id: 'fan', name: 'Ceiling / Standing Fans', watts: 75, qty: 3, icon: '🌀' },
+        { id: 'tv', name: 'Smart TVs & Decoder', watts: 120, qty: 1, icon: '📺' },
+        { id: 'laptop', name: 'Laptops & Wi-Fi Router', watts: 85, qty: 2, icon: '💻' },
+        { id: 'fridge', name: 'Refrigerator (Medium)', watts: 200, qty: 1, icon: '🧊' },
+        { id: 'freezer', name: 'Deep Freezer', watts: 300, qty: 0, icon: '❄️' },
+        { id: 'pump', name: 'Water Pumping Machine', watts: 750, qty: 0, icon: '💧' },
+        { id: 'ac', name: 'Inverter AC (1.5 HP)', watts: 1200, qty: 0, icon: '🌬️' }
+      ];
+
+      const applianceListEl = document.getElementById('appliance-list');
+      const totalWattsEl = document.getElementById('total-watts');
+      const recInverterEl = document.getElementById('rec-inverter');
+      const recBatteryEl = document.getElementById('rec-battery');
+      const recPanelsEl = document.getElementById('rec-panels');
+      const summaryTagsEl = document.getElementById('selected-summary-tags');
+      const loadStatusEl = document.getElementById('calc-load-status');
+
+      let currentRecommendedText = '';
+      let currentLoadBreakdown = '';
+
+      function renderAppliances() {
+        applianceListEl.innerHTML = appliances.map(item => `
+          <div class="flex items-center justify-between p-3.5 rounded-xl border ${item.qty > 0 ? 'border-amber-500/70 bg-amber-50/40' : 'border-slate-200 bg-slate-50/50'} transition-colors">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="text-xl shrink-0" aria-hidden="true">${item.icon}</span>
+              <div class="truncate">
+                <p class="font-display font-bold text-sm text-navy-900 truncate">${item.name}</p>
+                <p class="text-xs font-medium text-slate-500">${item.watts}W each</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0 ml-2">
+              <button type="button" data-action="dec" data-id="${item.id}" aria-label="Decrease ${item.name}" class="w-8 h-8 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-navy-900 font-bold flex items-center justify-center transition-colors">
+                &minus;
+              </button>
+              <span class="w-6 text-center font-display font-extrabold text-sm text-navy-900">${item.qty}</span>
+              <button type="button" data-action="inc" data-id="${item.id}" aria-label="Increase ${item.name}" class="w-8 h-8 rounded-lg bg-navy-900 hover:bg-navy-700 text-white font-bold flex items-center justify-center transition-colors">
+                +
+              </button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function updateCalculations() {
+        const totalWatts = appliances.reduce((sum, item) => sum + (item.watts * item.qty), 0);
+        // Apply 25% engineering safety margin & 0.85 power factor conversion to VA
+        const designVA = Math.ceil((totalWatts * 1.25) / 0.85);
+
+        let recInverter = '1.5 kVA Pure Sine';
+        let recBattery = '2.5 kWh LiFePO4';
+        let recPanels = '2 × 550W Mono (1.1kWp)';
+        let statusLabel = 'Starter Tier';
+
+        if (totalWatts === 0) {
+          recInverter = 'Select Appliances';
+          recBattery = '—';
+          recPanels = '—';
+          statusLabel = 'Awaiting Load';
+        } else if (designVA <= 1500) {
+          recInverter = '1.5 kVA Hybrid Inverter';
+          recBattery = '2.5 kWh LiFePO4 Storage';
+          recPanels = '2 × 550W Mono (1.1kWp)';
+          statusLabel = 'Apartment Backup';
+        } else if (designVA <= 3500) {
+          recInverter = '3.5 kVA Hybrid Inverter';
+          recBattery = '5.12 kWh LiFePO4 Storage';
+          recPanels = '4 × 550W Mono (2.2kWp)';
+          statusLabel = 'Home Essential';
+        } else if (designVA <= 5000) {
+          recInverter = '5 kVA Smart Hybrid';
+          recBattery = '5.12 – 10 kWh LiFePO4';
+          recPanels = '8 × 550W Mono (4.4kWp)';
+          statusLabel = 'Standard Home Pro';
+        } else if (designVA <= 10000) {
+          recInverter = '10 kVA Hybrid Pro';
+          recBattery = '10 – 15 kWh LiFePO4';
+          recPanels = '12 × 550W Mono (6.6kWp)';
+          statusLabel = 'Executive Home / Office';
+        } else {
+          recInverter = '15kVA+ Three-Phase Hybrid';
+          recBattery = '20 – 30+ kWh Rack LiFePO4';
+          recPanels = '24+ × 550W Mono (13.2kWp+)';
+          statusLabel = 'Commercial Heavy-Duty';
+        }
+
+        totalWattsEl.textContent = totalWatts.toLocaleString();
+        recInverterEl.textContent = recInverter;
+        recBatteryEl.textContent = recBattery;
+        recPanelsEl.textContent = recPanels;
+        loadStatusEl.textContent = statusLabel;
+
+        const selectedItems = appliances.filter(a => a.qty > 0);
+        if (selectedItems.length === 0) {
+          summaryTagsEl.innerHTML = '<span class="text-slate-500 italic">Add appliances on the left to build your load profile...</span>';
+          currentLoadBreakdown = '';
+        } else {
+          summaryTagsEl.innerHTML = selectedItems.map(item => `
+            <span class="px-2.5 py-1 rounded-md bg-slate-800 border border-slate-700 text-slate-200 font-medium">
+              ${item.qty}&times; ${item.name} (${item.qty * item.watts}W)
+            </span>
+          `).join('');
+          currentLoadBreakdown = `Calculated Load: ${totalWatts}W | Recommended: ${recInverter} + ${recBattery} | Appliances: ` +
+            selectedItems.map(i => `${i.qty}x ${i.name}`).join(', ');
+        }
+        currentRecommendedText = recInverter;
+      }
+
+      applianceListEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-id');
+        const action = btn.getAttribute('data-action');
+        const target = appliances.find(a => a.id === id);
+        if (!target) return;
+
+        if (action === 'inc') target.qty += 1;
+        if (action === 'dec' && target.qty > 0) target.qty -= 1;
+
+        renderAppliances();
+        updateCalculations();
+      });
+
+      document.getElementById('reset-calc-btn').addEventListener('click', () => {
+        appliances.forEach(a => a.qty = 0);
+        renderAppliances();
+        updateCalculations();
+      });
+
+      document.getElementById('preset-home-btn').addEventListener('click', () => {
+        const preset = { led: 12, fan: 4, tv: 2, laptop: 2, fridge: 1, freezer: 1, pump: 1, ac: 1 };
+        appliances.forEach(a => { a.qty = preset[a.id] ?? 0; });
+        renderAppliances();
+        updateCalculations();
+      });
+
+      // Pre-fill quote form from Load Calculator
+      const systemSelectEl = document.getElementById('system-interest');
+      const projectNotesEl = document.getElementById('project-notes');
+
+      document.getElementById('apply-calc-quote-btn').addEventListener('click', () => {
+        systemSelectEl.value = 'Custom Calculated Setup';
+        projectNotesEl.value = currentLoadBreakdown || `Interested in a ${currentRecommendedText} solar system. Please advise on site inspection.`;
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => document.getElementById('client-name').focus(), 500);
+      });
+
+      // Initialize calculator
+      renderAppliances();
+      updateCalculations();
+
+      /* ------------------------------------------------------------------- */
+      /* 3. PACKAGE SELECTION PRE-FILL                                       */
+      /* ------------------------------------------------------------------- */
+      document.querySelectorAll('.select-package-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pkgName = btn.getAttribute('data-package');
+          systemSelectEl.value = pkgName;
+          projectNotesEl.value = `Selected Turnkey Package: ${pkgName}. Please provide full quotation and site inspection schedule.`;
+          document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => document.getElementById('client-name').focus(), 500);
+        });
+      });
+
+      /* ------------------------------------------------------------------- */
+      /* 4. PORTFOLIO FILTERING                                              */
+      /* ------------------------------------------------------------------- */
+      const filterBtns = document.querySelectorAll('.project-filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+            b.classList.add('text-slate-600');
+          });
+          btn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+          btn.classList.remove('text-slate-600');
+
+          projectCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      /* ------------------------------------------------------------------- */
+      /* 5. FAQ ACCORDION                                                    */
+      /* ------------------------------------------------------------------- */
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const trigger = item.querySelector('.faq-trigger');
+        trigger.addEventListener('click', () => {
+          const isOpen = item.classList.contains('active');
+          faqItems.forEach(i => i.classList.remove('active'));
+          if (!isOpen) item.classList.add('active');
+        });
+      });
+
+      /* ------------------------------------------------------------------- */
+      /* 6. QUOTE & INSPECTION FORM HANDLING                                 */
+      /* ------------------------------------------------------------------- */
+      const quoteForm = document.getElementById('quote-form');
+      const formErrorBox = document.getElementById('form-error-box');
+      const formSuccessBox = document.getElementById('form-success-box');
+      const successSummaryText = document.getElementById('success-summary-text');
+
+      quoteForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('client-name').value.trim();
+        const phone = document.getElementById('client-phone').value.trim();
+        const location = document.getElementById('client-location').value.trim();
+        const system = systemSelectEl.value;
+
+        if (!name || !phone || !location) {
+          formErrorBox.classList.remove('hidden');
+          return;
+        }
+
+        formErrorBox.classList.add('hidden');
+        quoteForm.classList.add('hidden');
+        successSummaryText.textContent = `Thank you, ${name}! Our engineering desk has logged your request for "${system}" at ${location} and will reach out to ${phone} within 2 business hours.`;
+        formSuccessBox.classList.remove('hidden');
+      });
+
+      document.getElementById('reset-form-btn').addEventListener('click', () => {
+        quoteForm.reset();
+        formSuccessBox.classList.add('hidden');
+        quoteForm.classList.remove('hidden');
+      });
+
+      document.getElementById('send-whatsapp-quote-btn').addEventListener('click', () => {
+        const name = document.getElementById('client-name').value.trim() || 'Prospective Client';
+        const location = document.getElementById('client-location').value.trim() || 'Not specified';
+        const propType = document.getElementById('property-type').value;
+        const system = systemSelectEl.value;
+        const notes = projectNotesEl.value.trim();
+
+        const message = `Hello JB Solution,\nI would like to request a solar quote & site audit.\n\n*Name:* ${name}\n*Location:* ${location}\n*Property:* ${propType}\n*System:* ${system}\n*Notes:* ${notes || 'Please advise on best options.'}`;
+        const waUrl = `https://wa.me/2348005276588?text=${encodeURIComponent(message)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>
